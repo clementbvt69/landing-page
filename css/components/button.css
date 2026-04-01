@@ -1,0 +1,14 @@
+.btn-green {
+  display: inline-block;
+  background: #d2f53c;
+  color: #0b0b0b;
+  padding: 11px 26px;
+  font-family: 'Barlow', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-green:hover {
+  background: #bce030;
+  color: #0b0b0b;
+}
